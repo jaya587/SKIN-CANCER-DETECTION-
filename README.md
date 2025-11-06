@@ -130,7 +130,3 @@ skin-cancer-detection/
 M.Sc. Data Science & Business Analytics
 Deep Learning Enthusiast | Data Analyst Aspirant
 
-⭐ Support the Project
-
-If you like this project, consider giving it a ⭐ on GitHub!
-It helps the repository grow and reach more learners.
